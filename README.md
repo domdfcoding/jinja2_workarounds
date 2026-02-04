@@ -7,6 +7,13 @@ correctly indent your multi-line includes.
 ## Installation
 ```pip install jinja2_workarounds```
 
+Then enable the extension:
+
+```python3
+from jinja2_workarounds import MultiLineInclude
+
+environment = Environment(loader=FileSystemLoader('path/to/templates'), extensions=[MultiLineInclude])
+```
 
 ## Usage example
 ```jinja2
